@@ -1,4 +1,4 @@
 import MatrixCharacter
 
 def main : IO Unit :=
-  IO.println "MatrixCharacter: Part 1 verified."
+  IO.println "MatrixCharacter: all seven parts verified."
